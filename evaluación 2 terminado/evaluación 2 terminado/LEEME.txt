@@ -1,0 +1,27 @@
+REQUISITOS PARA QUE ESTE PROGRAMA FUNCIONE CORRECTAMENTE
+
+su dispositivo debe tener instalado:
+
+-MYSQL + extensión MYSQL Workbench 8.0 CE
+-Una versión de Python que contenga todas las librerías solicitadas
+
+Preparación de entorno:
+
+1. Ejecute el software MYSQL Workbench 8.0 CE
+
+2. Dentro del software ingrese al apartado "Local Instance"
+
+3. Ingrese todo el código que se encuentra en el archivo "archivo base de datos",
+selecciónelo por completo y ejecútelo (esto debe crear el esquema "Sistemadb")
+
+4. Ingrese al CMD de su dispositivo e ingrese el comando "python -m pip install mysql-connector-python"
+
+5. Dentro del cmd ingrese el comando "pip install openpyxl"
+
+6. Dentro del cmd ingrese el comando "pip install bcrypt"
+
+7. Para corroborar que las librerías se hayan instalado correctamente ingrese el comando
+"python -m pip list"
+
+8. para ingresar al sistema por primera vez utilize el rut "12345" y la contraseña "ADMINISTRADOR_0"
+
